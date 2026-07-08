@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sertifikat | Portofolio Digital</title>
+  <style>
+    :root{
+      --bg0:#060812;
+      --bg1:#090d22;
+      --neon1:#00e5ff;
+      --neon2:#a855f7;
+      --text:#e9f1ff;
+      --muted:rgba(233,241,255,.72);
+      --card:rgba(255,255,255,.06);
+      --stroke:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% 0%, rgba(0,229,255,.18), transparent 55%),
+        radial-gradient(900px 650px at 80% 10%, rgba(168,85,247,.18), transparent 55%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      overflow-x:hidden;
+    }
+    .grid-bg{
+      position:fixed; inset:0;
+      background:
+        linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(60% 55% at 50% 10%, rgba(0,0,0,1), rgba(0,0,0,0));
+      pointer-events:none;
+      opacity:.55;
+    }
+    .wrap{max-width:1000px;margin:0 auto;padding:28px 18px 60px;}
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+      padding:14px 0 22px;
+    }
+    .brand{display:flex;align-items:center;gap:12px;}
+    .logo{
+      width:40px;height:40px;border-radius:12px;
+      background: linear-gradient(135deg, rgba(0,229,255,.25), rgba(168,85,247,.25));
+      border:1px solid var(--stroke);
+      box-shadow: 0 0 18px rgba(0,229,255,.18);
+      position:relative;
+      overflow:hidden;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:-60% -60%;
+      background: conic-gradient(from 180deg, rgba(0,229,255,.0), rgba(0,229,255,.35), rgba(168,85,247,.35), rgba(0,229,255,.0));
+      animation: spin 6s linear infinite;
+      opacity:.9;
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .brand h1{font-size:14px;letter-spacing:.08em;margin:0;text-transform:uppercase;color:var(--muted)}
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius:12px;
+      border:1px solid transparent;
+      transition:.2s;
+    }
+    nav a:hover{
+      color:var(--text);
+      border-color: rgba(0,229,255,.25);
+      box-shadow: 0 0 18px rgba(0,229,255,.16);
+      background: rgba(255,255,255,.03);
+    }
+    main{display:grid;gap:18px;}
+    .hero{
+      padding:20px;
+      border-radius:18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid var(--stroke);
+      box-shadow: 0 0 40px rgba(0,229,255,.08);
+      position:relative;
+      overflow:hidden;
+    }
+    .hero:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(600px 220px at 10% 0%, rgba(0,229,255,.25), transparent 55%),
+                  radial-gradient(520px 220px at 90% 10%, rgba(168,85,247,.25), transparent 60%);
+      pointer-events:none;
+      opacity:.75;
+    }
+    .hero h2{position:relative;margin:0 0 6px;font-size:22px}
+    .hero p{position:relative;margin:0;color:var(--muted);line-height:1.5}
+
+    .card{
+      border-radius:20px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.12);
+      padding:18px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.25);
+    }
+
+    .img-frame{
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.03);
+      overflow:hidden;
+      box-shadow: 0 0 26px rgba(168,85,247,.12);
+    }
+    .img-frame img{
+      display:block;
+      width:100%;
+      height:auto;
+      aspect-ratio: 16 / 10;
+      object-fit:cover;
+    }
+
+    .footer-note{color:var(--muted);font-size:12px;margin-top:10px}
+
+    /* Reveal */
+    .reveal{opacity:0; transform: translateY(10px); transition: .7s ease;}
+    .reveal.on{opacity:1; transform: translateY(0)}
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>Portofolio Digital • Masa Depan</h1>
+      </div>
+      <nav aria-label="Navigasi">
+        <a href="index.html">Home</a>
+        <a href="sertifikat.html" style="border-color: rgba(0,229,255,.35); color: var(--text); box-shadow: 0 0 18px rgba(0,229,255,.16);">Sertifikat</a>
+        <a href="content.html">Content</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal" data-reveal>
+        <h2>Sertifikat</h2>
+       
+      </section>
+
+      <section class="card reveal" data-reveal>
+        <div class="img-frame">
+          <!-- GANTI src di bawah dengan file sertifikat/URL milikmu -->
+          <div style="display:grid; gap:14px; grid-template-columns: repeat(3, minmax(0,1fr));">
+            <figure class="img-frame" style="margin:0;">
+              <img src="sertif 1.png" alt="Sertifikat 1" style="aspect-ratio: 4 / 3;" />
+            </figure>
+            <figure class="img-frame" style="margin:0;">
+              <img src="sertif 2.png" alt="Sertifikat 2" style="aspect-ratio: 4 / 3;" />
+            </figure>
+            <figure class="img-frame" style="margin:0;">
+              <img src="sertif 3.png" alt="Sertifikat 3" style="aspect-ratio: 4 / 3;" />
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // simple reveal
+    const els = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target);} });
+    }, { threshold: 0.15 });
+    els.forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
+
